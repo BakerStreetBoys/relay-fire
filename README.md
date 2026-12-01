@@ -1,5 +1,5 @@
 # رِلی API برای Arman VPN روی Railway
-
+https://github.com/armanlife/arman-vpn-client
 یک رِلی کوچک PHP که درخواست‌های API کلاینت (ورود، Guardian، لیست سرورها) را وقتی دسترسی مستقیم به Mozilla مسدود است، از مسیر Railway عبور می‌دهد. ترافیک خودِ VPN از این مسیر رد نمی‌شود.
 
 فقط این دامنه‌ها (و زیردامنه‌هایشان) رِلی می‌شوند: `mozilla.org`، `mozilla.com`، `firefox.com`، `github.com`، `githubusercontent.com`، `jsdelivr.net`. ریدایرکت‌ها دنبال نمی‌شوند و به کلاینت برگردانده می‌شوند.
